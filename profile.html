@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Learn Dashboard</title>
+    <link rel="stylesheet" href="profile.css" />
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="sidebar">
+        <h2 class="logo">E-Learn</h2>
+
+        <ul class="menu">
+            <li><i class="fa-solid fa-gauge-high"></i> Dashboard</li>
+            <li><i class="fa-solid fa-layer-group"></i> All Courses</li>
+            <li><i class="fa-solid fa-book"></i> My Courses</li>
+            <li><i class="fa-solid fa-list-check"></i> Assignments</li>
+            <li><i class="fa-solid fa-graduation-cap"></i> Grades</li>
+            <li><i class="fa-solid fa-award"></i> Certificates</li>
+        </ul>
+
+        <ul class="menu-bottom">
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+            <li class="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</li>
+        </ul>
+    </aside>
+
+    <!-- ============ MAIN ============ -->
+    <main class="main-content">
+
+        <!-- top bar -->
+        <header class="top-bar">
+            <div class="left-top">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <h3>Welcome, Alice Johnson</h3>
+
+            <div class="right-top">
+                <div class="icon">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="icon"><i class="fa-solid fa-calendar-days"></i></div>
+                <div class="icon"><i class="fa-solid fa-user"></i></div>
+            </div>
+        </header>
+
+        <div class="profile-container">
+
+    <!-- PROFILE HEADER -->
+    <div class="profile-header">
+        <img class="profile-img" src="profile.jpeg" alt="Profile">
+        <div>
+            <h2 class="student-name">Amina Hussaini</h2>
+            <p class="degree">Bachelor of Computer Science • 3rd Year</p>
+
+            <div class="profile-buttons">
+                <span class="status-badge">Public</span>
+                <button class="copy-link">Copy profile link</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- VISIBILITY -->
+    <section class="profile-section">
+        <h3>Profile visibility</h3>
+        <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider round"></span>
+        </label>
+        <span class="public-text">Anyone with the link can view your profile</span>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-info">
+        <div class="stat-card">
+            <h4>Course Progress</h4>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 70%;"></div>
+            </div>
+            <p>70% Complete</p>
+        </div>
+
+        <div class="stat-card">
+            <h4>Hours Studied</h4>
+            <p class="num">42 hrs</p>
+        </div>
+
+        <div class="stat-card">
+            <h4>Achievements</h4>
+            <p>6 Badges</p>
+        </div>
+    </section>
+
+    <!-- ADDITIONAL INFO -->
+    <section class="profile-section">
+        <h3>Additional information</h3>
+
+        <div class="info-grid">
+            <div class="info-box">
+                <strong>Bio:</strong>
+                <p>Passionate full-stack developer & self-paced learner.</p>
+            </div>
+
+            <div class="info-box">
+                <strong>Languages:</strong>
+                <p>Dari, English, Urdu</p>
+            </div>
+
+            <div class="info-box">
+                <strong>Skills:</strong>
+                <p>JavaScript, Python, SQL, GitHub</p>
+            </div>
+
+            <div class="info-box">
+                <strong>Hobbies:</strong>
+                <p>Chess, Photography, Hiking</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BADGES -->
+    <section class="profile-section">
+        <h3>Badges</h3>
+        <div class="badges">
+            <span class="badge">Top Performer</span>
+            <span class="badge">Fast Learner</span>
+            <span class="badge">Consistency Star</span>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="profile-section">
+        <h3>Certificates</h3>
+        <div class="certificates">
+            <div class="cert-card">
+                <p>JavaScript Essentials</p>
+                <button>View</button>
+            </div>
+            <div class="cert-card">
+                <p>Frontend Development</p>
+                <button>View</button>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<script src="profile.js"></script>
+
+
+        <!-- STATS -->
+        <section class="stats">
+            <div class="stat-box"> <p>Enrolled Courses</p> <h3>5</h3></div>
+            <div class="stat-box"> <p>Assignments Due</p> <h3>2</h3></div>
+            <div class="stat-box"> <p>Average Grade</p> <h3>88%</h3></div>
+            <div class="stat-box"> <p>Certificates Earned</p> <h3>3</h3></div>
+        </section>
+
+        <!-- COURSES TABLE -->
+        <section class="mycourses-section">
+            <h3>My Courses</h3>
+
+            <table>
+                <tr><th>Course</th><th>Tier</th><th>Status</th></tr>
+                <tr><td>Web Development</td><td>75%</td><td>Active</td></tr>
+                <tr><td>Data Science</td><td>45%</td><td>In Progress</td></tr>
+                <tr><td>UI/UX Design</td><td>100%</td><td>Completed</td></tr>
+                <tr><td>Intro to Python</td><td>60%</td><td>Ongoing</td></tr>
+            </table>
+        </section>
+
+    </main>
+    <script>
+        document.querySelector(".copy-link").addEventListener("click", () => {
+    navigator.clipboard.writeText("yourplatform.com/student/amina");
+    alert("Profile link copied!");
+});
+
+    </script>
+
+<script src="script.js"></script>
+</body>
+</html>

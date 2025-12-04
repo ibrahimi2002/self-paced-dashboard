@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Paced Course</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ================= LEFT SIDEBAR =================== -->
+  <aside class="sidebar" id="sidebar">
+     <h2 class="logo">E-Learn</h2>
+
+    <!-- ========= SECTION 1 ========= -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(1)">
+        <span>Section 1 — Dart Fundamentals</span>
+        <span class="arrow">▼</span>
+      </div>
+
+      <ul class="section-content" id="sec-1">
+        <li class="lesson-item" data-section="1" data-lesson="0">Intro to Dart</li>
+        <li class="lesson-item" data-section="1" data-lesson="1">Variables & Types</li>
+        <li class="lesson-item" data-section="1" data-lesson="2">Conditions & Loops</li>
+        <li class="lesson-item assignment" data-section="1">📝 Assignment 1.1</li>
+      </ul>
+    </div>
+
+    <!-- ========= SECTION 2 ========= -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(2)">
+        <span>Section 2 — Dart onject oreinted </span>
+        <span class="arrow">▼</span>
+      </div>
+
+      <ul class="section-content" id="sec-2">
+        <li class="lesson-item" data-section="2" data-lesson="0">Classes & Objects</li>
+        <li class="lesson-item" data-section="2" data-lesson="1">Constructors</li>
+        <li class="lesson-item" data-section="2" data-lesson="2">Inheritance</li>
+        <li class="lesson-item assignment" data-section="2">📝 Assignment 2.1</li>
+      </ul>
+    </div>
+
+    <!-- ========= SECTION 3 ========= -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(3)">
+        <span>Section 3 — Flutter Basics</span>
+        <span class="arrow">▼</span>
+      </div>
+
+      <ul class="section-content" id="sec-3">
+        <li class="lesson-item" data-section="3" data-lesson="0">Setup Flutter</li>
+        <li class="lesson-item" data-section="3" data-lesson="1">First App</li>
+        <li class="lesson-item" data-section="3" data-lesson="2">Widgets</li>
+        <li class="lesson-item assignment" data-section="3">📝 Assignment 3.1</li>
+      </ul>
+    </div>
+
+    <!-- ========= SECTION 4 ========= -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(4)">
+        <span>Section 4 — Layout Widgets</span>
+        <span class="arrow">▼</span>
+      </div>
+
+      <ul class="section-content" id="sec-4">
+        <li class="lesson-item" data-section="4" data-lesson="0">Column & Row</li>
+        <li class="lesson-item" data-section="4" data-lesson="1">Container & Padding</li>
+        <li class="lesson-item" data-section="4" data-lesson="2">ListView</li>
+        <li class="lesson-item assignment" data-section="4">📝 Assignment 4.1</li>
+      </ul>
+    </div>
+
+    <!-- ========= SECTION 5 ========= -->
+    <div class="section">
+      <div class="section-header" onclick="toggleSection(5)">
+        <span>Section 5 — User Interaction</span>
+        <span class="arrow">▼</span>
+      </div>
+
+      <ul class="section-content" id="sec-5">
+        <li class="lesson-item" data-section="5" data-lesson="0">DiceUp App</li>
+        <li class="lesson-item" data-section="5" data-lesson="1">Gesture Demo</li>
+        <li class="lesson-item" data-section="5" data-lesson="2">Buttons & Touch</li>
+        <li class="lesson-item assignment" data-section="5">📝 Assignment 5.1</li>
+      </ul>
+    </div>
+
+   <div class="certificate-card">
+    <h3>Course Certificate.</h3>
+    <p>Complete all lessons to be eligible for a certificate!</p>
+  </div>
+
+  </aside>
+
+  <!--  RIGHT CONTENT  -->
+  <main class="content" id="main">
+
+        <!-- top bar -->
+        <header class="top-bar">
+            <div class="left-top">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <h3>Welcome, Alice Johnson</h3>
+
+            <div class="right-top">
+    <div class="icon">
+        <i class="fa-solid fa-bell"></i>
+        <span class="badge">3</span>
+    </div>
+    <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+    <div class="icon"><i class="fa-solid fa-calendar-days"></i></div>
+
+    <!-- 👇 Only wrap this one with <a> — NO class changes -->
+    <div class="icon">
+        <a href="profile.html" style="color: inherit; text-decoration: none;">
+            <i class="fa-solid fa-user"></i>
+        </a>
+    </div>
+</div>
+
+            
+        </header>
+
+    <h2 id="lesson-title">Welcome to the Course</h2>
+    <div id="video-container"></div>
+
+    <div class="button-box">
+      <button class="nav-btn" onclick="goPrev()">← Previous</button>
+      <button class="nav-btn" onclick="goNext()">Next →</button>
+    </div>
+
+    <div id="assignment-box" style="display:none">
+      <h3 id="assign-title"></h3>
+      <p id="assign-desc"></p>
+      <p><strong>Due Date:</strong> 11/27/25, 12:30 AM</p>
+      <p><strong>Your Marks:</strong> <span id="marks">Not graded</span></p>
+
+      <input type="file" id="fileUpload" />
+      <button onclick="submitAssignment()">Submit Assignment</button>
+      <p id="subConfirm" style="color:green;font-weight:bold;"></p>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div id="comments-box" style="display:none">
+      <h3>Comments</h3>
+      <textarea id="comment-input" placeholder="Add a comment..."></textarea>
+      <button onclick="postComment()" id="post">Post Comment</button>
+      <div id="comment-list"></div>
+    </div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
